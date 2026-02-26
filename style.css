@@ -1,0 +1,49 @@
+@charset "UTF-8";
+
+body{
+    background-color:rgb(14, 0, 23) ;
+}
+.perfil {
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    padding: 7px;
+    background-color: rgb(67, 17, 100);
+}
+
+h1 {
+    text-align: center;
+    color:rgb(240, 224, 250);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.descricao{
+    text-align: center;
+    color:rgb(240, 224, 250);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h3{
+    text-align: center;
+    color:rgb(240, 224, 250);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+hr{
+    margin-left: 100px;
+    margin-right: 100px ;
+}
+
+p{
+    margin-left: 25%;
+    margin-right: 25%;
+    color:rgb(240, 224, 250);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul{
+    list-style-type:none;
+    text-align: center;
+    margin-right: 2% ;
+    color:rgb(240, 224, 250);
+}
